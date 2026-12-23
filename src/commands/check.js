@@ -24,7 +24,7 @@ function outputResults (results, outputInJson) {
   } else {
     if (results.stats.failures !== 0) {
       console.log(
-                `${results.stats.failures} of ${results.stats.tests} tests failed.`
+                `${results.stats.failures} of ${results.stats.checks} tests failed.`
       )
       console.log('Failed tests:')
       let i = 1
@@ -44,7 +44,7 @@ function outputResults (results, outputInJson) {
       }
     } else {
       console.log(
-                `${results.stats.passes} of ${results.stats.tests} tests passed.`
+                `${results.stats.passes} of ${results.stats.checks} tests passed.`
       )
       console.log('Tests:')
       let i = 1
