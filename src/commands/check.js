@@ -31,7 +31,7 @@ function outputResults (results, outputInJson) {
       for (const test of results.failures) {
         console.log(` ${i++}) ${test.description}`)
         for (const error of test.errors) {
-          console.log(`    Error: ${error.message}`)
+          console.log(`    Error: ${typeof error === 'string' ? error : error.message}`)
           if (error.suggestion) {
             console.log(`    Suggestion: ${error.suggestion}`)
           }
